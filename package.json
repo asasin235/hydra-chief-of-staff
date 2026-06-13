@@ -1,0 +1,35 @@
+{
+  "name": "hydra-chief-of-staff",
+  "version": "0.1.0",
+  "description": "A genericized showcase of a multi-agent orchestration architecture: registry-driven agents, a cross-provider LLM router (Claude + Gemini behind one interface), and a persistent-context layer (SQLite + vector memory).",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "demo": "node src/index.js"
+  },
+  "keywords": [
+    "multi-agent",
+    "llm",
+    "orchestration",
+    "agent-routing",
+    "anthropic",
+    "claude",
+    "gemini",
+    "vector-memory"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/asasin235/hydra-chief-of-staff.git"
+  },
+  "optionalDependencies": {
+    "@anthropic-ai/sdk": "^0.30.0",
+    "@google/genai": "^0.3.0",
+    "better-sqlite3": "^11.0.0",
+    "ioredis": "^5.4.0"
+  }
+}

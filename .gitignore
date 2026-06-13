@@ -1,0 +1,28 @@
+# Secrets — never commit real credentials
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Persistent-context data (schema is versioned; data is NOT)
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+lancedb/
+vector-store/
+*.jsonl
+
+# Logs & runtime
+logs/
+*.log
+.DS_Store
+
+# Editor / OS
+.idea/
+.vscode/
+*.swp
